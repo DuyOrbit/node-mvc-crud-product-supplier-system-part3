@@ -26,7 +26,7 @@ A web application for managing products and suppliers with full CRUD features, u
 
 ```bash
 git clone <repository-url>
-cd node-mvc-crud-product-supplier-system
+cd node-mvc-crud-product-supplier-system-part3
 ```
 
 2. **Install dependencies**
